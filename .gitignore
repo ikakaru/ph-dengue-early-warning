@@ -1,0 +1,22 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+.impeccable/
+.streamlit/secrets.toml
+~$*
+
+# Raw data: the 36 MiB archive and extracted workbook are reproducible
+# from Zenodo. Keep the directory and an optional note; ignore the payload.
+data/raw/*
+!data/raw/README.md
+
+# Committed on purpose (small, needed to verify the submission):
+#   data/processed/*.csv
+#   models/*.joblib, models/*.json, models/*.csv, models/model_card.md
+#   reports/evaluation.md, reports/tables/*.csv, reports/figures/*.png
+# Do not add blanket ignore rules for those paths.

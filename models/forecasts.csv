@@ -1,0 +1,69 @@
+region,region_name,horizon,forecast_date,iso_year,iso_week,forecast_cases,lower,upper,trailing_avg4,pct_change,level_ratio,risk_score,risk_level,seasonal_baseline,baseline_years,baseline_method,growth_points,level_points,interval_method
+REGION III,Central Luzon (III),1,2025-12-29,2026,1,376.9,321.7,426.1,1114.5,-66.2,0.66,0,Low,569.5,8,iso_week_median,0,0,empirical
+REGION IV-A,CALABARZON (IV-A),1,2025-12-29,2026,1,226.6,171.5,275.9,283.0,-19.9,0.41,0,Low,547.0,8,iso_week_median,0,0,empirical
+REGION VII,Central Visayas (VII),1,2025-12-29,2026,1,102.1,46.9,151.3,108.0,-5.5,0.39,0,Low,262.0,8,iso_week_median,0,0,empirical
+REGION I,Ilocos Region (I),1,2025-12-29,2026,1,99.2,44.0,148.4,114.2,-13.2,0.77,0,Low,128.5,8,iso_week_median,0,0,empirical
+REGION XI,Davao Region (XI),1,2025-12-29,2026,1,93.2,38.1,142.5,72.0,29.5,0.43,1,Moderate,218.5,8,iso_week_median,1,0,empirical
+REGION X,Northern Mindanao (X),1,2025-12-29,2026,1,84.0,28.8,133.3,86.5,-2.9,0.42,0,Low,201.0,8,iso_week_median,0,0,empirical
+NCR,National Capital Region,1,2025-12-29,2026,1,82.2,27.1,131.5,98.8,-16.7,0.18,0,Low,449.5,8,iso_week_median,0,0,empirical
+CAR,Cordillera Administrative Region,1,2025-12-29,2026,1,80.1,24.9,129.3,65.2,22.7,0.79,1,Moderate,101.0,8,iso_week_median,1,0,empirical
+REGION IX,Zamboanga Peninsula (IX),1,2025-12-29,2026,1,44.0,0.0,93.3,46.8,-5.9,0.2,0,Low,221.0,8,iso_week_median,0,0,empirical
+REGION II,Cagayan Valley (II),1,2025-12-29,2026,1,39.7,0.0,89.0,34.2,15.9,0.27,0,Low,145.5,8,iso_week_median,0,0,empirical
+REGION VI,Western Visayas (VI),1,2025-12-29,2026,1,39.3,0.0,88.5,54.2,-27.6,0.33,0,Low,119.5,8,iso_week_median,0,0,empirical
+REGION XIII,Caraga (XIII),1,2025-12-29,2026,1,35.4,0.0,84.7,30.0,18.0,0.17,0,Low,210.5,8,iso_week_median,0,0,empirical
+REGION XII,SOCCSKSARGEN (XII),1,2025-12-29,2026,1,26.2,0.0,75.4,25.2,3.7,0.1,0,Low,264.0,8,iso_week_median,0,0,empirical
+BARMM,Bangsamoro Autonomous Region in Muslim Mindanao,1,2025-12-29,2026,1,24.8,0.0,74.1,39.8,-37.6,0.3,0,Low,84.0,8,iso_week_median,0,0,empirical
+MIMAROPA,MIMAROPA,1,2025-12-29,2026,1,18.7,0.0,68.0,5.0,274.1,0.17,2,High,110.0,8,iso_week_median,2,0,empirical
+REGION V,Bicol Region (V),1,2025-12-29,2026,1,17.8,0.0,67.0,21.5,-17.3,0.49,0,Low,36.0,8,iso_week_median,0,0,empirical
+REGION VIII,Eastern Visayas (VIII),1,2025-12-29,2026,1,14.5,0.0,63.8,3.5,315.6,0.11,2,High,138.0,8,iso_week_median,2,0,empirical
+REGION III,Central Luzon (III),2,2026-01-05,2026,2,383.8,305.0,468.3,1114.5,-65.6,0.88,0,Low,435.5,8,iso_week_median,0,0,empirical
+REGION IV-A,CALABARZON (IV-A),2,2026-01-05,2026,2,240.0,161.3,324.5,283.0,-15.2,0.44,0,Low,545.0,8,iso_week_median,0,0,empirical
+REGION VII,Central Visayas (VII),2,2026-01-05,2026,2,115.4,36.6,199.9,108.0,6.8,0.42,0,Low,277.0,8,iso_week_median,0,0,empirical
+REGION XI,Davao Region (XI),2,2026-01-05,2026,2,111.6,32.9,196.1,72.0,55.0,0.53,2,High,209.0,8,iso_week_median,2,0,empirical
+NCR,National Capital Region,2,2026-01-05,2026,2,110.6,31.9,195.1,98.8,12.0,0.23,0,Low,480.0,8,iso_week_median,0,0,empirical
+REGION X,Northern Mindanao (X),2,2026-01-05,2026,2,107.8,29.0,192.3,86.5,24.6,0.36,1,Moderate,295.5,8,iso_week_median,1,0,empirical
+REGION I,Ilocos Region (I),2,2026-01-05,2026,2,85.0,6.3,169.5,114.2,-25.6,0.76,0,Low,112.0,8,iso_week_median,0,0,empirical
+CAR,Cordillera Administrative Region,2,2026-01-05,2026,2,78.8,0.1,163.3,65.2,20.8,0.7,1,Moderate,113.0,8,iso_week_median,1,0,empirical
+REGION IX,Zamboanga Peninsula (IX),2,2026-01-05,2026,2,60.3,0.0,144.8,46.8,29.0,0.44,1,Moderate,138.5,8,iso_week_median,1,0,empirical
+REGION XIII,Caraga (XIII),2,2026-01-05,2026,2,47.0,0.0,131.5,30.0,56.6,0.26,2,High,182.0,8,iso_week_median,2,0,empirical
+REGION VI,Western Visayas (VI),2,2026-01-05,2026,2,42.1,0.0,126.6,54.2,-22.4,0.33,0,Low,129.5,8,iso_week_median,0,0,empirical
+REGION II,Cagayan Valley (II),2,2026-01-05,2026,2,37.6,0.0,122.1,34.2,9.7,0.26,0,Low,145.0,8,iso_week_median,0,0,empirical
+REGION XII,SOCCSKSARGEN (XII),2,2026-01-05,2026,2,36.4,0.0,120.9,25.2,44.0,0.13,1,Moderate,287.0,8,iso_week_median,1,0,empirical
+REGION VIII,Eastern Visayas (VIII),2,2026-01-05,2026,2,25.7,0.0,110.2,3.5,633.4,0.2,2,High,129.0,8,iso_week_median,2,0,empirical
+MIMAROPA,MIMAROPA,2,2026-01-05,2026,2,25.2,0.0,109.7,5.0,404.2,0.21,2,High,119.0,8,iso_week_median,2,0,empirical
+BARMM,Bangsamoro Autonomous Region in Muslim Mindanao,2,2026-01-05,2026,2,22.8,0.0,107.3,39.8,-42.7,0.35,0,Low,66.0,8,iso_week_median,0,0,empirical
+REGION V,Bicol Region (V),2,2026-01-05,2026,2,14.4,0.0,98.9,21.5,-33.2,0.26,0,Low,54.5,8,iso_week_median,0,0,empirical
+REGION III,Central Luzon (III),3,2026-01-12,2026,3,375.8,297.4,501.7,1114.5,-66.3,0.84,0,Low,445.5,8,iso_week_median,0,0,empirical
+REGION IV-A,CALABARZON (IV-A),3,2026-01-12,2026,3,254.4,176.1,380.4,283.0,-10.1,0.5,0,Low,512.5,8,iso_week_median,0,0,empirical
+NCR,National Capital Region,3,2026-01-12,2026,3,147.0,68.7,273.0,98.8,48.9,0.35,1,Moderate,425.5,8,iso_week_median,1,0,empirical
+REGION XI,Davao Region (XI),3,2026-01-12,2026,3,133.4,55.0,259.3,72.0,85.2,0.62,2,High,215.0,8,iso_week_median,2,0,empirical
+REGION X,Northern Mindanao (X),3,2026-01-12,2026,3,128.2,49.8,254.1,86.5,48.2,0.46,1,Moderate,278.0,8,iso_week_median,1,0,empirical
+REGION VII,Central Visayas (VII),3,2026-01-12,2026,3,126.9,48.6,252.9,108.0,17.5,0.49,0,Low,257.0,8,iso_week_median,0,0,empirical
+CAR,Cordillera Administrative Region,3,2026-01-12,2026,3,97.8,19.5,223.8,65.2,49.9,1.07,2,High,91.5,8,iso_week_median,1,1,empirical
+REGION I,Ilocos Region (I),3,2026-01-12,2026,3,89.4,11.1,215.4,114.2,-21.7,0.85,0,Low,105.5,8,iso_week_median,0,0,empirical
+REGION IX,Zamboanga Peninsula (IX),3,2026-01-12,2026,3,74.8,0.0,200.7,46.8,60.0,0.44,2,High,169.5,8,iso_week_median,2,0,empirical
+REGION XIII,Caraga (XIII),3,2026-01-12,2026,3,65.0,0.0,190.9,30.0,116.6,0.33,2,High,199.5,8,iso_week_median,2,0,empirical
+REGION II,Cagayan Valley (II),3,2026-01-12,2026,3,62.8,0.0,188.8,34.2,83.5,0.49,2,High,129.0,8,iso_week_median,2,0,empirical
+REGION XII,SOCCSKSARGEN (XII),3,2026-01-12,2026,3,56.2,0.0,182.1,25.2,122.5,0.21,2,High,268.0,8,iso_week_median,2,0,empirical
+REGION VI,Western Visayas (VI),3,2026-01-12,2026,3,52.0,0.0,177.9,54.2,-4.2,0.45,0,Low,115.5,8,iso_week_median,0,0,empirical
+REGION VIII,Eastern Visayas (VIII),3,2026-01-12,2026,3,41.9,0.0,167.9,3.5,1097.7,0.33,2,High,125.5,8,iso_week_median,2,0,empirical
+MIMAROPA,MIMAROPA,3,2026-01-12,2026,3,41.4,0.0,167.3,5.0,728.1,0.39,2,High,106.5,8,iso_week_median,2,0,empirical
+BARMM,Bangsamoro Autonomous Region in Muslim Mindanao,3,2026-01-12,2026,3,24.3,0.0,150.3,39.8,-38.8,0.38,0,Low,64.5,8,iso_week_median,0,0,empirical
+REGION V,Bicol Region (V),3,2026-01-12,2026,3,3.7,0.0,129.7,21.5,-82.6,0.09,0,Low,41.0,8,iso_week_median,0,0,empirical
+REGION IV-A,CALABARZON (IV-A),4,2026-01-19,2026,4,268.0,174.4,427.4,283.0,-5.3,0.53,0,Low,508.5,8,iso_week_median,0,0,empirical
+REGION III,Central Luzon (III),4,2026-01-19,2026,4,259.0,165.4,418.4,1114.5,-76.8,0.57,0,Low,451.5,8,iso_week_median,0,0,empirical
+NCR,National Capital Region,4,2026-01-19,2026,4,179.0,85.4,338.4,98.8,81.2,0.45,2,High,393.5,8,iso_week_median,2,0,empirical
+REGION XI,Davao Region (XI),4,2026-01-19,2026,4,162.9,69.3,322.3,72.0,126.3,0.81,2,High,201.5,8,iso_week_median,2,0,empirical
+REGION X,Northern Mindanao (X),4,2026-01-19,2026,4,159.3,65.7,318.7,86.5,84.1,0.54,2,High,294.5,8,iso_week_median,2,0,empirical
+REGION VII,Central Visayas (VII),4,2026-01-19,2026,4,138.7,45.1,298.1,108.0,28.4,0.59,1,Moderate,235.5,8,iso_week_median,1,0,empirical
+CAR,Cordillera Administrative Region,4,2026-01-19,2026,4,110.9,17.4,270.4,65.2,70.0,1.4,3,High,79.5,8,iso_week_median,2,1,empirical
+REGION IX,Zamboanga Peninsula (IX),4,2026-01-19,2026,4,100.2,6.6,259.6,46.8,114.3,0.66,2,High,151.0,8,iso_week_median,2,0,empirical
+REGION I,Ilocos Region (I),4,2026-01-19,2026,4,87.2,0.0,246.6,114.2,-23.7,1.12,1,Moderate,78.0,8,iso_week_median,0,1,empirical
+REGION XII,SOCCSKSARGEN (XII),4,2026-01-19,2026,4,82.1,0.0,241.5,25.2,225.2,0.32,2,High,258.5,8,iso_week_median,2,0,empirical
+REGION II,Cagayan Valley (II),4,2026-01-19,2026,4,80.3,0.0,239.7,34.2,134.4,0.71,2,High,113.5,8,iso_week_median,2,0,empirical
+REGION XIII,Caraga (XIII),4,2026-01-19,2026,4,79.6,0.0,239.0,30.0,165.4,0.43,2,High,183.5,8,iso_week_median,2,0,empirical
+REGION VI,Western Visayas (VI),4,2026-01-19,2026,4,61.0,0.0,220.4,54.2,12.4,0.53,0,Low,115.5,8,iso_week_median,0,0,empirical
+REGION VIII,Eastern Visayas (VIII),4,2026-01-19,2026,4,54.4,0.0,213.8,3.5,1453.1,0.47,2,High,116.0,8,iso_week_median,2,0,empirical
+MIMAROPA,MIMAROPA,4,2026-01-19,2026,4,50.3,0.0,209.7,5.0,905.3,0.45,2,High,111.5,8,iso_week_median,2,0,empirical
+BARMM,Bangsamoro Autonomous Region in Muslim Mindanao,4,2026-01-19,2026,4,24.1,0.0,183.5,39.8,-39.4,0.38,0,Low,63.5,8,iso_week_median,0,0,empirical
+REGION V,Bicol Region (V),4,2026-01-19,2026,4,0.0,0.0,159.4,21.5,-100.0,0.0,0,Low,52.0,8,iso_week_median,0,0,empirical

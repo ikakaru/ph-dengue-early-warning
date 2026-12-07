@@ -1,0 +1,181 @@
+model,feature,importance
+linear_regression,cases_lag1,3.1310671199875226e-13
+linear_regression,cases_lag2,3.223651781015235e-13
+linear_regression,cases_lag3,3.1696289085719203e-13
+linear_regression,cases_lag4,6.990762324431713e-15
+linear_regression,cases_lag5,3.61289747094814e-14
+linear_regression,cases_lag6,1.8030941846610447e-14
+linear_regression,cases_lag8,5.186304443019259e-16
+linear_regression,cases_roll4,1.298429125963139e-12
+linear_regression,cases_roll8,2.597825814182599e-13
+linear_regression,cases_roll12,0.0
+linear_regression,cases_std4,4.680103721190473e-15
+linear_regression,cases_max4,3.5082872182520964e-14
+linear_regression,rainfall_lag0,0.0001440543912991699
+linear_regression,rainfall_lag1,0.00014405139076938202
+linear_regression,rainfall_lag2,0.00014194152266236735
+linear_regression,rainfall_lag3,0.00014125955549088
+linear_regression,rainfall_lag4,5.31887346476733e-18
+linear_regression,rainfall_lag6,5.671433338617122e-16
+linear_regression,rainfall_lag8,0.0
+linear_regression,rainfall_roll4,0.00048730574552308575
+linear_regression,rainfall_roll12,1.8763523163279347e-15
+linear_regression,temperature_lag0,0.01430796684200762
+linear_regression,temperature_lag1,0.014071797255220795
+linear_regression,temperature_lag2,0.014298450799755018
+linear_regression,temperature_lag3,0.014608271122592359
+linear_regression,temperature_lag4,3.0100640798012986e-17
+linear_regression,temperature_lag6,3.4047802768125564e-17
+linear_regression,temperature_lag8,2.5005186592746234e-16
+linear_regression,temperature_roll4,0.05506739134252998
+linear_regression,temperature_roll12,2.122661605397809e-14
+linear_regression,humidity_lag0,0.10102881691441229
+linear_regression,humidity_lag1,0.10247701456104506
+linear_regression,humidity_lag2,0.10463766540142187
+linear_regression,humidity_lag3,0.10312482332329218
+linear_regression,humidity_lag4,0.0
+linear_regression,humidity_lag6,5.626616409629213e-16
+linear_regression,humidity_lag8,1.6176775788396867e-15
+linear_regression,humidity_roll4,0.39339900569158576
+linear_regression,humidity_roll12,1.2381929686138437e-14
+linear_regression,week_sin,0.0
+linear_regression,week_cos,6.658100160708002e-17
+linear_regression,week_sin2,9.332937074320495e-17
+linear_regression,week_cos2,1.0619702787099323e-17
+linear_regression,region_BARMM,0.0048452266178355356
+linear_regression,region_CAR,0.004830623881617017
+linear_regression,region_MIMAROPA,0.004811276218875894
+linear_regression,region_NCR,0.004786663238296294
+linear_regression,region_REGION I,0.004835490230777524
+linear_regression,region_REGION II,0.004801218546296343
+linear_regression,region_REGION III,0.004849926634455986
+linear_regression,region_REGION IV-A,0.004801391143528681
+linear_regression,region_REGION IX,0.004835312626372461
+linear_regression,region_REGION V,0.004864870484430977
+linear_regression,region_REGION VI,0.004781590004656252
+linear_regression,region_REGION VII,0.004806384117243571
+linear_regression,region_REGION VIII,0.004830845750600083
+linear_regression,region_REGION X,0.0048500458792297375
+linear_regression,region_REGION XI,0.0048063833510477195
+linear_regression,region_REGION XII,0.004820986853454648
+linear_regression,region_REGION XIII,0.004761948559022643
+random_forest,cases_lag1,0.34376212236246706
+random_forest,cases_lag2,0.023382027034505766
+random_forest,cases_lag3,0.0042529772069122476
+random_forest,cases_lag4,0.0
+random_forest,cases_lag5,0.0006686703096167813
+random_forest,cases_lag6,0.0034004827794529
+random_forest,cases_lag8,0.0
+random_forest,cases_roll4,0.168546926231414
+random_forest,cases_roll8,0.0025869320302325076
+random_forest,cases_roll12,0.0
+random_forest,cases_std4,0.01727660557235223
+random_forest,cases_max4,0.4021964196576668
+random_forest,rainfall_lag0,0.0
+random_forest,rainfall_lag1,0.0003919901522606629
+random_forest,rainfall_lag2,0.0011111280508744954
+random_forest,rainfall_lag3,0.0013056768445094695
+random_forest,rainfall_lag4,0.0006720267728495384
+random_forest,rainfall_lag6,0.002763390950982578
+random_forest,rainfall_lag8,3.499908786613061e-05
+random_forest,rainfall_roll4,0.0016846121477164942
+random_forest,rainfall_roll12,0.0013585658872214321
+random_forest,temperature_lag0,0.0
+random_forest,temperature_lag1,0.0
+random_forest,temperature_lag2,5.1406973369297966e-05
+random_forest,temperature_lag3,0.0
+random_forest,temperature_lag4,0.0
+random_forest,temperature_lag6,0.00032107862199184955
+random_forest,temperature_lag8,0.0023647339131682463
+random_forest,temperature_roll4,0.0
+random_forest,temperature_roll12,0.0
+random_forest,humidity_lag0,0.0
+random_forest,humidity_lag1,0.0
+random_forest,humidity_lag2,0.0
+random_forest,humidity_lag3,0.0
+random_forest,humidity_lag4,0.0
+random_forest,humidity_lag6,0.0010099645129809833
+random_forest,humidity_lag8,0.002226062819324785
+random_forest,humidity_roll4,0.0
+random_forest,humidity_roll12,0.0006160443037644962
+random_forest,week_sin,0.0
+random_forest,week_cos,0.013079864181233065
+random_forest,week_sin2,0.0
+random_forest,week_cos2,0.00415849816932421
+random_forest,region_BARMM,3.418807089726807e-07
+random_forest,region_CAR,1.2586095859659871e-06
+random_forest,region_MIMAROPA,2.6000521077328227e-05
+random_forest,region_NCR,0.0
+random_forest,region_REGION I,2.1064934762248476e-06
+random_forest,region_REGION II,0.0
+random_forest,region_REGION III,0.0
+random_forest,region_REGION IV-A,0.0006922487192145931
+random_forest,region_REGION IX,8.639196040337544e-07
+random_forest,region_REGION V,0.0
+random_forest,region_REGION VI,2.1066576747758372e-05
+random_forest,region_REGION VII,0.0
+random_forest,region_REGION VIII,5.452170693077346e-06
+random_forest,region_REGION X,1.2315760979079465e-05
+random_forest,region_REGION XI,4.482879440407565e-06
+random_forest,region_REGION XII,1.0655894414355036e-05
+random_forest,region_REGION XIII,0.0
+gradient_boosting,cases_lag1,0.3183597765917652
+gradient_boosting,cases_lag2,0.0016750155028367544
+gradient_boosting,cases_lag3,0.0077124801101489315
+gradient_boosting,cases_lag4,0.0
+gradient_boosting,cases_lag5,0.00880963631482562
+gradient_boosting,cases_lag6,0.0019874817696765514
+gradient_boosting,cases_lag8,0.0
+gradient_boosting,cases_roll4,0.08649080764836091
+gradient_boosting,cases_roll8,0.0019761348707059926
+gradient_boosting,cases_roll12,0.0005195027082293955
+gradient_boosting,cases_std4,0.004884071331684021
+gradient_boosting,cases_max4,0.520546407815158
+gradient_boosting,rainfall_lag0,0.00017084845421562648
+gradient_boosting,rainfall_lag1,0.00059733098465981
+gradient_boosting,rainfall_lag2,0.0
+gradient_boosting,rainfall_lag3,0.0008077144485497073
+gradient_boosting,rainfall_lag4,0.0010825920029848524
+gradient_boosting,rainfall_lag6,0.0
+gradient_boosting,rainfall_lag8,0.0
+gradient_boosting,rainfall_roll4,0.0013213665553307313
+gradient_boosting,rainfall_roll12,0.0
+gradient_boosting,temperature_lag0,0.0009260103397612011
+gradient_boosting,temperature_lag1,0.0011388567389625708
+gradient_boosting,temperature_lag2,0.0006145985318377634
+gradient_boosting,temperature_lag3,0.0022396043200921803
+gradient_boosting,temperature_lag4,0.00015133081777424798
+gradient_boosting,temperature_lag6,0.000543817921146975
+gradient_boosting,temperature_lag8,0.002041708678190132
+gradient_boosting,temperature_roll4,0.006016169841119949
+gradient_boosting,temperature_roll12,0.0
+gradient_boosting,humidity_lag0,0.0012745535185633595
+gradient_boosting,humidity_lag1,0.0
+gradient_boosting,humidity_lag2,0.0011298204527741746
+gradient_boosting,humidity_lag3,0.0
+gradient_boosting,humidity_lag4,0.0013320256013067773
+gradient_boosting,humidity_lag6,0.0006859836511938766
+gradient_boosting,humidity_lag8,0.0
+gradient_boosting,humidity_roll4,0.0
+gradient_boosting,humidity_roll12,0.00010192281510619332
+gradient_boosting,week_sin,0.0009600763862168775
+gradient_boosting,week_cos,0.015770198926985366
+gradient_boosting,week_sin2,0.0028621085322386654
+gradient_boosting,week_cos2,0.0
+gradient_boosting,region_BARMM,0.0
+gradient_boosting,region_CAR,0.0
+gradient_boosting,region_MIMAROPA,0.0
+gradient_boosting,region_NCR,6.90335047273848e-05
+gradient_boosting,region_REGION I,0.0
+gradient_boosting,region_REGION II,0.00033535243907684956
+gradient_boosting,region_REGION III,0.0018535768751062572
+gradient_boosting,region_REGION IV-A,0.0005222341171389894
+gradient_boosting,region_REGION IX,0.0
+gradient_boosting,region_REGION V,3.29628231004757e-05
+gradient_boosting,region_REGION VI,0.00120599214909615
+gradient_boosting,region_REGION VII,0.0
+gradient_boosting,region_REGION VIII,0.0002071378213214908
+gradient_boosting,region_REGION X,0.0010437560880296576
+gradient_boosting,region_REGION XI,0.0
+gradient_boosting,region_REGION XII,0.0
+gradient_boosting,region_REGION XIII,0.0

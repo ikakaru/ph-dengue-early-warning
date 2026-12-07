@@ -1,0 +1,13 @@
+statistic,value
+n,850.0
+Mean residual (actual - predicted),-4.506071086995186
+Residual SD,75.19617329782369
+Residual skew,-0.7824204174010805
+P10 residual,-60.84122916497103
+Median residual,-4.438641274346011
+P90 residual,47.892535483466474
+Mean absolute error,41.540262804310515
+Median absolute error,24.36790152825229
+P90 absolute error,85.80156852043984
+Share |error| <= 50 cases (%),77.41176470588236
+Share |error| <= 100 cases (%),91.52941176470588

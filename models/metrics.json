@@ -1,0 +1,674 @@
+{
+  "generated_at": "2026-12-07T11:36:49+00:00",
+  "target": "weekly dengue cases one week after the forecast origin",
+  "dataset": {
+    "rows": 6664,
+    "regions": 17,
+    "start": "2016-03-21",
+    "end": "2025-12-15"
+  },
+  "split": {
+    "train_end": "2024-12-30",
+    "test_start": "2025-01-06",
+    "test_end": "2025-12-15",
+    "train_rows": 5814,
+    "test_rows": 850
+  },
+  "feature_count": 60,
+  "best_model": "linear_regression",
+  "models": {
+    "linear_regression": {
+      "mae": 41.54,
+      "rmse": 75.287,
+      "r2": 0.9689,
+      "mape": 31.73,
+      "smape": 20.65,
+      "n_test": 850,
+      "train_seconds": 0.04
+    },
+    "random_forest": {
+      "mae": 54.559,
+      "rmse": 115.632,
+      "r2": 0.9267,
+      "mape": 74.51,
+      "smape": 21.74,
+      "n_test": 850,
+      "train_seconds": 11.48
+    },
+    "gradient_boosting": {
+      "mae": 60.348,
+      "rmse": 127.094,
+      "r2": 0.9114,
+      "mape": 73.55,
+      "smape": 24.52,
+      "n_test": 850,
+      "train_seconds": 42.38
+    },
+    "naive_last_week": {
+      "mae": 43.574,
+      "rmse": 83.883,
+      "r2": 0.9614,
+      "mape": 22.65,
+      "smape": 17.1,
+      "n_test": 850,
+      "train_seconds": 0.0
+    }
+  },
+  "per_region": {
+    "linear_regression": {
+      "BARMM": {
+        "mae": 13.721,
+        "rmse": 17.927,
+        "r2": 0.8254,
+        "mape": 14.05,
+        "smape": 13.44,
+        "n_test": 50
+      },
+      "CAR": {
+        "mae": 26.361,
+        "rmse": 36.261,
+        "r2": 0.7745,
+        "mape": 19.42,
+        "smape": 18.56,
+        "n_test": 50
+      },
+      "MIMAROPA": {
+        "mae": 35.163,
+        "rmse": 47.139,
+        "r2": 0.8765,
+        "mape": 132.11,
+        "smape": 34.74,
+        "n_test": 50
+      },
+      "NCR": {
+        "mae": 113.057,
+        "rmse": 163.94,
+        "r2": 0.8914,
+        "mape": 28.59,
+        "smape": 20.01,
+        "n_test": 50
+      },
+      "REGION I": {
+        "mae": 32.276,
+        "rmse": 42.385,
+        "r2": 0.9654,
+        "mape": 18.01,
+        "smape": 16.51,
+        "n_test": 50
+      },
+      "REGION II": {
+        "mae": 31.558,
+        "rmse": 43.211,
+        "r2": 0.9226,
+        "mape": 22.06,
+        "smape": 18.21,
+        "n_test": 50
+      },
+      "REGION III": {
+        "mae": 145.786,
+        "rmse": 196.245,
+        "r2": 0.9254,
+        "mape": 13.67,
+        "smape": 12.24,
+        "n_test": 50
+      },
+      "REGION IV-A": {
+        "mae": 82.836,
+        "rmse": 116.992,
+        "r2": 0.9308,
+        "mape": 11.16,
+        "smape": 10.43,
+        "n_test": 50
+      },
+      "REGION IX": {
+        "mae": 25.088,
+        "rmse": 30.233,
+        "r2": 0.7412,
+        "mape": 25.85,
+        "smape": 20.77,
+        "n_test": 50
+      },
+      "REGION V": {
+        "mae": 11.264,
+        "rmse": 14.38,
+        "r2": 0.2182,
+        "mape": 32.23,
+        "smape": 30.36,
+        "n_test": 50
+      },
+      "REGION VI": {
+        "mae": 37.042,
+        "rmse": 51.066,
+        "r2": 0.888,
+        "mape": 34.32,
+        "smape": 20.79,
+        "n_test": 50
+      },
+      "REGION VII": {
+        "mae": 23.016,
+        "rmse": 27.477,
+        "r2": 0.923,
+        "mape": 14.55,
+        "smape": 13.52,
+        "n_test": 50
+      },
+      "REGION VIII": {
+        "mae": 17.694,
+        "rmse": 23.378,
+        "r2": 0.6569,
+        "mape": 74.45,
+        "smape": 44.4,
+        "n_test": 50
+      },
+      "REGION X": {
+        "mae": 27.218,
+        "rmse": 33.03,
+        "r2": 0.8466,
+        "mape": 15.84,
+        "smape": 13.63,
+        "n_test": 50
+      },
+      "REGION XI": {
+        "mae": 32.849,
+        "rmse": 39.533,
+        "r2": 0.8251,
+        "mape": 26.1,
+        "smape": 17.08,
+        "n_test": 50
+      },
+      "REGION XII": {
+        "mae": 31.65,
+        "rmse": 39.185,
+        "r2": 0.8172,
+        "mape": 29.64,
+        "smape": 20.09,
+        "n_test": 50
+      },
+      "REGION XIII": {
+        "mae": 19.604,
+        "rmse": 23.26,
+        "r2": 0.9279,
+        "mape": 27.32,
+        "smape": 26.21,
+        "n_test": 50
+      }
+    },
+    "random_forest": {
+      "BARMM": {
+        "mae": 14.018,
+        "rmse": 16.756,
+        "r2": 0.8475,
+        "mape": 16.08,
+        "smape": 14.25,
+        "n_test": 50
+      },
+      "CAR": {
+        "mae": 32.564,
+        "rmse": 51.185,
+        "r2": 0.5507,
+        "mape": 25.87,
+        "smape": 20.11,
+        "n_test": 50
+      },
+      "MIMAROPA": {
+        "mae": 44.636,
+        "rmse": 59.524,
+        "r2": 0.803,
+        "mape": 699.12,
+        "smape": 37.42,
+        "n_test": 50
+      },
+      "NCR": {
+        "mae": 162.971,
+        "rmse": 259.723,
+        "r2": 0.7275,
+        "mape": 53.37,
+        "smape": 25.31,
+        "n_test": 50
+      },
+      "REGION I": {
+        "mae": 38.116,
+        "rmse": 56.921,
+        "r2": 0.9376,
+        "mape": 22.23,
+        "smape": 17.27,
+        "n_test": 50
+      },
+      "REGION II": {
+        "mae": 42.418,
+        "rmse": 61.957,
+        "r2": 0.841,
+        "mape": 35.21,
+        "smape": 23.26,
+        "n_test": 50
+      },
+      "REGION III": {
+        "mae": 236.769,
+        "rmse": 324.879,
+        "r2": 0.7954,
+        "mape": 19.99,
+        "smape": 17.72,
+        "n_test": 50
+      },
+      "REGION IV-A": {
+        "mae": 118.961,
+        "rmse": 166.961,
+        "r2": 0.859,
+        "mape": 16.16,
+        "smape": 14.42,
+        "n_test": 50
+      },
+      "REGION IX": {
+        "mae": 22.075,
+        "rmse": 26.29,
+        "r2": 0.8043,
+        "mape": 24.02,
+        "smape": 19.83,
+        "n_test": 50
+      },
+      "REGION V": {
+        "mae": 10.053,
+        "rmse": 12.935,
+        "r2": 0.3674,
+        "mape": 29.66,
+        "smape": 23.91,
+        "n_test": 50
+      },
+      "REGION VI": {
+        "mae": 49.46,
+        "rmse": 67.763,
+        "r2": 0.8028,
+        "mape": 63.87,
+        "smape": 25.37,
+        "n_test": 50
+      },
+      "REGION VII": {
+        "mae": 25.709,
+        "rmse": 30.208,
+        "r2": 0.9069,
+        "mape": 15.66,
+        "smape": 14.49,
+        "n_test": 50
+      },
+      "REGION VIII": {
+        "mae": 19.611,
+        "rmse": 24.61,
+        "r2": 0.6198,
+        "mape": 141.01,
+        "smape": 46.03,
+        "n_test": 50
+      },
+      "REGION X": {
+        "mae": 30.444,
+        "rmse": 39.936,
+        "r2": 0.7758,
+        "mape": 15.83,
+        "smape": 14.33,
+        "n_test": 50
+      },
+      "REGION XI": {
+        "mae": 31.589,
+        "rmse": 45.98,
+        "r2": 0.7634,
+        "mape": 31.22,
+        "smape": 16.3,
+        "n_test": 50
+      },
+      "REGION XII": {
+        "mae": 30.565,
+        "rmse": 41.632,
+        "r2": 0.7936,
+        "mape": 36.16,
+        "smape": 20.92,
+        "n_test": 50
+      },
+      "REGION XIII": {
+        "mae": 17.542,
+        "rmse": 22.202,
+        "r2": 0.9343,
+        "mape": 21.18,
+        "smape": 18.64,
+        "n_test": 50
+      }
+    },
+    "gradient_boosting": {
+      "BARMM": {
+        "mae": 15.984,
+        "rmse": 19.136,
+        "r2": 0.8011,
+        "mape": 18.67,
+        "smape": 17.22,
+        "n_test": 50
+      },
+      "CAR": {
+        "mae": 36.424,
+        "rmse": 52.38,
+        "r2": 0.5295,
+        "mape": 28.36,
+        "smape": 23.23,
+        "n_test": 50
+      },
+      "MIMAROPA": {
+        "mae": 46.874,
+        "rmse": 62.088,
+        "r2": 0.7857,
+        "mape": 648.56,
+        "smape": 36.33,
+        "n_test": 50
+      },
+      "NCR": {
+        "mae": 177.866,
+        "rmse": 281.95,
+        "r2": 0.6789,
+        "mape": 59.09,
+        "smape": 29.83,
+        "n_test": 50
+      },
+      "REGION I": {
+        "mae": 37.824,
+        "rmse": 57.139,
+        "r2": 0.9371,
+        "mape": 23.2,
+        "smape": 17.7,
+        "n_test": 50
+      },
+      "REGION II": {
+        "mae": 48.078,
+        "rmse": 67.356,
+        "r2": 0.812,
+        "mape": 37.14,
+        "smape": 24.81,
+        "n_test": 50
+      },
+      "REGION III": {
+        "mae": 257.447,
+        "rmse": 356.516,
+        "r2": 0.7537,
+        "mape": 20.09,
+        "smape": 18.58,
+        "n_test": 50
+      },
+      "REGION IV-A": {
+        "mae": 130.889,
+        "rmse": 192.124,
+        "r2": 0.8133,
+        "mape": 17.29,
+        "smape": 15.2,
+        "n_test": 50
+      },
+      "REGION IX": {
+        "mae": 23.883,
+        "rmse": 28.657,
+        "r2": 0.7675,
+        "mape": 25.88,
+        "smape": 22.66,
+        "n_test": 50
+      },
+      "REGION V": {
+        "mae": 12.677,
+        "rmse": 15.216,
+        "r2": 0.1246,
+        "mape": 41.06,
+        "smape": 34.23,
+        "n_test": 50
+      },
+      "REGION VI": {
+        "mae": 54.931,
+        "rmse": 73.447,
+        "r2": 0.7683,
+        "mape": 64.99,
+        "smape": 29.84,
+        "n_test": 50
+      },
+      "REGION VII": {
+        "mae": 34.559,
+        "rmse": 41.835,
+        "r2": 0.8215,
+        "mape": 20.08,
+        "smape": 18.55,
+        "n_test": 50
+      },
+      "REGION VIII": {
+        "mae": 21.215,
+        "rmse": 26.354,
+        "r2": 0.564,
+        "mape": 135.35,
+        "smape": 50.36,
+        "n_test": 50
+      },
+      "REGION X": {
+        "mae": 35.869,
+        "rmse": 45.826,
+        "r2": 0.7048,
+        "mape": 19.38,
+        "smape": 17.07,
+        "n_test": 50
+      },
+      "REGION XI": {
+        "mae": 39.731,
+        "rmse": 52.693,
+        "r2": 0.6892,
+        "mape": 31.93,
+        "smape": 19.13,
+        "n_test": 50
+      },
+      "REGION XII": {
+        "mae": 33.026,
+        "rmse": 44.602,
+        "r2": 0.7631,
+        "mape": 36.59,
+        "smape": 21.46,
+        "n_test": 50
+      },
+      "REGION XIII": {
+        "mae": 18.638,
+        "rmse": 23.758,
+        "r2": 0.9248,
+        "mape": 22.66,
+        "smape": 20.68,
+        "n_test": 50
+      }
+    }
+  },
+  "residual_quantiles": {
+    "q10": -60.84122916497103,
+    "q90": 47.892535483466474,
+    "model": "linear_regression"
+  },
+  "naive_rmse_reduction_pct": 10.25,
+  "validation": {
+    "protocol": "Fit before 2023-01-01, score 2023. Robustness folds refit on data before 2019 and 2022 and score those years. The 2025 test window is never used for selection.",
+    "window": {
+      "fit_before": "2023-01-01",
+      "start": "2023-01-02",
+      "end": "2024-12-30",
+      "rows": 1785,
+      "regions": 17
+    },
+    "selection_rule": "Per algorithm, keep the candidate with the lowest 2023 validation RMSE (mean fold RMSE used as a robustness check); best_model is the algorithm with the lowest 2023 validation RMSE.",
+    "models": {
+      "linear_regression": {
+        "mae": 43.875,
+        "rmse": 78.822,
+        "r2": 0.9547,
+        "mape": 18.81,
+        "smape": 19.22,
+        "n_test": 1785,
+        "target_transform": "none",
+        "params": {}
+      },
+      "random_forest": {
+        "mae": 50.712,
+        "rmse": 95.286,
+        "r2": 0.9338,
+        "mape": 17.7,
+        "smape": 16.39,
+        "n_test": 1785,
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 4,
+          "max_features": 0.4
+        }
+      },
+      "gradient_boosting": {
+        "mae": 53.901,
+        "rmse": 102.332,
+        "r2": 0.9237,
+        "mape": 20.16,
+        "smape": 18.5,
+        "n_test": 1785,
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "max_depth": 3
+        }
+      }
+    },
+    "folds": {
+      "linear_regression": {
+        "2019": 120.584,
+        "2022": 63.18,
+        "2023": 78.822
+      },
+      "random_forest": {
+        "2019": 391.131,
+        "2022": 97.143,
+        "2023": 95.286
+      },
+      "gradient_boosting": {
+        "2019": 364.06,
+        "2022": 105.66,
+        "2023": 102.332
+      }
+    },
+    "mean_fold_rmse": {
+      "linear_regression": 87.529,
+      "random_forest": 194.52,
+      "gradient_boosting": 190.684
+    },
+    "candidates": [
+      {
+        "model": "linear_regression",
+        "target_transform": "none",
+        "params": {},
+        "validation_rmse": 78.822,
+        "validation_mae": 43.875,
+        "selected": true
+      },
+      {
+        "model": "linear_regression",
+        "target_transform": "log1p",
+        "params": {},
+        "validation_rmse": 266.301,
+        "validation_mae": 125.921,
+        "selected": false
+      },
+      {
+        "model": "linear_regression",
+        "target_transform": "region_scaled",
+        "params": {},
+        "validation_rmse": 172.621,
+        "validation_mae": 109.5,
+        "selected": false
+      },
+      {
+        "model": "random_forest",
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 2,
+          "max_features": 0.6
+        },
+        "validation_rmse": 95.438,
+        "validation_mae": 50.398,
+        "selected": false
+      },
+      {
+        "model": "random_forest",
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 4,
+          "max_features": 0.4
+        },
+        "validation_rmse": 95.286,
+        "validation_mae": 50.712,
+        "selected": true
+      },
+      {
+        "model": "random_forest",
+        "target_transform": "log1p",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 4,
+          "max_features": 0.3
+        },
+        "validation_rmse": 99.821,
+        "validation_mae": 52.628,
+        "selected": false
+      },
+      {
+        "model": "random_forest",
+        "target_transform": "region_scaled",
+        "params": {
+          "n_estimators": 400,
+          "min_samples_leaf": 4,
+          "max_features": 0.4
+        },
+        "validation_rmse": 192.519,
+        "validation_mae": 107.63,
+        "selected": false
+      },
+      {
+        "model": "gradient_boosting",
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.05,
+          "max_depth": 3
+        },
+        "validation_rmse": 102.332,
+        "validation_mae": 53.901,
+        "selected": true
+      },
+      {
+        "model": "gradient_boosting",
+        "target_transform": "none",
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.03,
+          "max_depth": 4
+        },
+        "validation_rmse": 104.199,
+        "validation_mae": 53.329,
+        "selected": false
+      },
+      {
+        "model": "gradient_boosting",
+        "target_transform": "log1p",
+        "params": {
+          "n_estimators": 300,
+          "learning_rate": 0.03,
+          "max_depth": 5
+        },
+        "validation_rmse": 103.351,
+        "validation_mae": 53.728,
+        "selected": false
+      },
+      {
+        "model": "gradient_boosting",
+        "target_transform": "region_scaled",
+        "params": {
+          "n_estimators": 400,
+          "learning_rate": 0.03,
+          "max_depth": 4
+        },
+        "validation_rmse": 157.091,
+        "validation_mae": 80.59,
+        "selected": false
+      }
+    ]
+  }
+}

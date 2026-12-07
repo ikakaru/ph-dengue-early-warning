@@ -1,0 +1,38 @@
+{
+  "method": "rolling_origin_empirical",
+  "model": "linear_regression",
+  "refit_per_origin": true,
+  "origin_count": 36,
+  "origin_start": "2022-03-28",
+  "origin_end": "2024-12-02",
+  "backtest_end": "2024-12-30",
+  "min_residuals": 30,
+  "horizons": {
+    "1": {
+      "q10": -55.1657,
+      "q90": 49.2487,
+      "n": 612,
+      "method": "empirical"
+    },
+    "2": {
+      "q10": -78.7257,
+      "q90": 84.5098,
+      "n": 612,
+      "method": "empirical"
+    },
+    "3": {
+      "q10": -78.3304,
+      "q90": 125.9386,
+      "n": 612,
+      "method": "empirical"
+    },
+    "4": {
+      "q10": -93.5841,
+      "q90": 159.4153,
+      "n": 612,
+      "method": "empirical"
+    }
+  },
+  "fallback_horizons": [],
+  "skipped_origins": 0
+}
